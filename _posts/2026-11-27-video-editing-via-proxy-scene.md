@@ -43,7 +43,7 @@ thumbnail: /assets/img/blog/proxy-scene.jpg
   .prose ul.limits { padding: 1rem 1.2rem 1rem 2.4rem; background: var(--t-diff); border-radius: .7rem; }
   .prose ul.limits li::marker { color: var(--c-diff); }
   .prose ul.limits strong { color: #8a3d06; }
-  .prose .cells { display: grid; grid-template-columns: repeat(var(--n, 1), minmax(0, 1fr)); gap: .4rem; --wipe: 50%; --cut: 50%; }
+  .prose .cells { display: grid; grid-template-columns: repeat(var(--n, 1), minmax(0, 1fr)); gap: .4rem; --wipe: 75%; --cut: 25%; }
   .prose .cell { position: relative; min-width: 0; overflow: hidden; border-radius: .4rem; background: #111; }
   .prose .cell video { aspect-ratio: 7 / 4; object-fit: cover; border-radius: 0; }
   .prose .cell .lab, .prose .cell .w-tag { position: absolute; font-size: .72rem; line-height: 1.2; color: #fff; background: rgba(10, 12, 20, .68); padding: .18rem .45rem; border-radius: .25rem; pointer-events: none; }
@@ -406,7 +406,7 @@ Splitting the work between an agent and a diffusion model gives a video editor w
     }
     groups.forEach(function (g) {
       var vids = Array.prototype.slice.call(g.querySelectorAll('video')), lead = vids[0], on = false;
-      setWipe(g, 50);
+      setWipe(g, 75);
       g.addEventListener('pointerdown', function (e) {
         var w = e.target.closest('.wipe'); if (!w || e.button !== 0) return;
         e.preventDefault(); w.setPointerCapture(e.pointerId);
