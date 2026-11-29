@@ -324,7 +324,7 @@ Last, we ask whether the proxy is needed at all. The base video model can genera
   <p class="cap">Where direct generation does well. Left: our render over its proxy. Right: the base model from first frame and prompt alone. The base model's clips are 5.2 seconds, its minimum length; ours hold their last frame to match.</p>
 </div>
 
-For events the model knows well, direct generation works, and often looks better than ours: its tractor beam is a proper cone of light and its fish is wet and coloured, where ours inherit a faint beam and a grey fish from the proxy. By our count it produced the requested event in all five external-object effects and in essentially all fourteen break-ups.
+For events the model knows well, direct generation works, and sometimes looks better than ours: its tractor beam is a proper cone of light and its fish is wet and coloured, where ours inherit a faint beam and a grey fish from the proxy. By our count it produced the requested event in all five external-object effects and in essentially all fourteen break-ups.
 
 <div class="panel">
   <div class="clips">
@@ -337,18 +337,18 @@ For events the model knows well, direct generation works, and often looks better
   <p class="cap">Where it does not. Asked for a squashed rhino, a cow with a giraffe's neck, an elephant flying on its ears, a bus on a scissor lift and a squashed horse and rider, the base model mostly leaves the subject as it was.</p>
 </div>
 
-For unusual deformations it mostly does nothing, or turns the request into ordinary behaviour such as an elephant lying down. By our count it produced about 2 of 14 squashes and about 6 of 14 of the agents' own inventions. With the proxy, our render followed the edited geometry in all 47, because the proxy dictates the shape; a few of those results are still hard to read, for example a flattened elephant against pale sand.
+For unusual deformations it mostly does nothing, or turns the request into ordinary behaviour such as an elephant lying down. By our count it produced about 2 of 14 squashes and about 6 of 14 of the agents' own inventions. With the proxy, our render followed the edited geometry in all 47, because the proxy dictates the shape.
 
 | Kind of effect | Base model shows the effect | Our render follows the proxy |
 | --- | --- | --- |
 | External object or creature | 5 of 5 | 5 of 5 |
 | Break-up | about 14 of 14 | 14 of 14 |
 | Squash | about 2 of 14 | 14 of 14 |
-| Agent's own choice | about 6 of 14 | 14 of 14 |
+| Per-scene customized effects | about 6 of 14 | 14 of 14 |
 
 These counts are a first reading from four frames per clip, not a formal evaluation, and the prompts are long descriptions written from the proxy scenes, which helps the base model.
 
-Our reading has three parts. For usual effects, events the base model has seen many times, we are somewhat worse: direct generation looks better and needs no agent. For unusual effects we are much better, because the proxy is what makes the event happen at all. And in both cases our result is far more editable. Direct generation gives one sample per prompt, with no way to start the effect 8 frames later, halve it, or film it from another camera while everything else stays the same. Ours is a script, so each of those is a parameter change and a re-render.
+Our reading has three parts. For usual effects, events the base model has seen many times, we are somewhat worse: direct generation looks better and needs no agent. For unusual effects we are much better, because the proxy is what makes the event happen at all. **And in both cases our result can be edited.** Direct generation gives one sample per prompt, with no way to start the effect 8 frames later, halve it, or film it from another camera while everything else stays the same. **Ours is a script, so each of those edits is a parameter change and a re-render.**
 
 ### What it costs
 
