@@ -250,7 +250,7 @@ The renders follow the proxies' poses at the frames we checked, and identities s
 
 An effect is made the same way as the scene: an agent writes it as code. A second agent starts from the reconstructed scene and a one-line request, and writes a Blender script that animates the effect. It may deform the subject's mesh, cut it into pieces, or model a new object and make the subject react to it. The grey render of that edited scene then goes to the diffusion model as before. Each effect took an agent 25 to 60 minutes.
 
-The scripts differ a lot. The squashed car is a few shape keys driven by weight curves. The break-ups cut the posed mesh into solid pieces and bake a ballistic flight for each. The robot deforms nothing: the car is cut into about sixty rigid panels, and each slides from its place on the car to a docking position on a procedurally animated skeleton.
+The scripts differ a lot. A squash is a few shape keys driven by weight curves. The break-ups cut the posed mesh into solid pieces and bake a ballistic flight for each. The robot deforms nothing: the car is cut into about sixty rigid panels, and each slides from its place on the car to a docking position on a procedurally animated skeleton.
 
 <div class="panel">
   <div class="clips three">
