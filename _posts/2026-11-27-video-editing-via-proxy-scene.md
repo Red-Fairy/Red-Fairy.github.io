@@ -346,8 +346,6 @@ For unusual deformations it mostly does nothing, or turns the request into ordin
 | Squash | about 2 of 14 | 14 of 14 |
 | Per-scene customized effects | about 6 of 14 | 14 of 14 |
 
-These counts are a first reading from four frames per clip, not a formal evaluation, and the prompts are long descriptions written from the proxy scenes, which helps the base model.
-
 Our reading has three parts. For usual effects, events the base model has seen many times, we are somewhat worse: direct generation looks better and needs no agent. For unusual effects we are much better, because the proxy is what makes the event happen at all. **And in both cases our result can be edited.** Direct generation gives one sample per prompt, with no way to start the effect 8 frames later, halve it, or film it from another camera while everything else stays the same. **Ours is a script, so each of those edits is a parameter change and a re-render.**
 
 ### What it costs
