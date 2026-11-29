@@ -11,6 +11,8 @@ thumbnail: /assets/img/blog/proxy-scene.jpg
   .note { max-width: 56rem; --c-agent: #155fbe; --c-edit: #6d3fc4; --c-proxy: #4b5563; --c-diff: #c2570c; --c-good: #0b7a55;
           --t-agent: #e8f0fe; --t-edit: #f0eafc; --t-proxy: #eef0f3; --t-diff: #fdeede; --t-good: #e3f4ec; }
   .note-heading h1 { background: linear-gradient(90deg, var(--c-agent), var(--c-edit) 55%, var(--c-diff)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .note-heading .meta { display: none; }
+  .note-heading h1 { text-wrap: balance; }
   .prose h2 { margin-top: 3.2rem; padding: .1rem 0 .1rem .8rem; border-left: .32rem solid var(--c-agent); }
   .prose h3 { color: var(--c-agent); }
   .prose code { background: var(--t-agent); color: #0d3c7a; padding: .08em .35em; border-radius: .25rem; font-size: .9em; }
