@@ -1,6 +1,6 @@
 ---
 layout: research-note
-title: Video editing through an agent-built proxy scene
+title: Video editing through an agent-built proxy scene
 description: An agent rebuilds a clip as a 3D scene in code, edits it there, and a video diffusion model turns the untextured render back into video. One framework covers camera, time and visual effects, and every edit stays adjustable afterwards.
 topic: Video editing
 thumbnail: /assets/img/blog/proxy-scene.jpg
@@ -12,7 +12,6 @@ thumbnail: /assets/img/blog/proxy-scene.jpg
           --t-agent: #e8f0fe; --t-edit: #f0eafc; --t-proxy: #eef0f3; --t-diff: #fdeede; --t-good: #e3f4ec; }
   .note-heading h1 { background: linear-gradient(90deg, var(--c-agent), var(--c-edit) 55%, var(--c-diff)); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .note-heading .meta { display: none; }
-  .note-heading h1 { text-wrap: balance; }
   .prose h2 { margin-top: 3.2rem; padding: .1rem 0 .1rem .8rem; border-left: .32rem solid var(--c-agent); }
   .prose h3 { color: var(--c-agent); }
   .prose code { background: var(--t-agent); color: #0d3c7a; padding: .08em .35em; border-radius: .25rem; font-size: .9em; }
