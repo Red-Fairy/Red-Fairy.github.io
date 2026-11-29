@@ -358,7 +358,7 @@ Our reading has three parts. For usual effects, events the base model has seen m
 | Grey proxy render | 0.5 to 3 min for most scenes | per edit |
 | Diffusion render | about 8 min | per edit |
 
-Camera and time edits need no agent after reconstruction, so they cost one proxy render and one diffusion render. From the agents' timestamped logs, 85 to 95 per cent of an agent's hour is the model reasoning and writing code; waiting on Blender is a few minutes.
+All times are measured on a single B300 GPU. Camera and time edits need no agent after reconstruction, so they cost one proxy render and one diffusion render. From the agents' timestamped logs, 85 to 95 per cent of an agent's hour is the model reasoning and writing code; waiting on Blender is a few minutes.
 
 ## Limitations
 
@@ -367,7 +367,6 @@ Camera and time edits need no agent after reconstruction, so they cost one proxy
 - **Reconstruction is approximate.** Silhouette overlap is 0.67 to 0.91, and the render follows the proxy's errors. Subjects close in colour to their background, such as a flattened rhino beside a log, become hard to read.
 - **Consistency covers geometry, not appearance.** Regions the first frame does not show are imagined again in every render. We have not measured how consistent they are across rounds of editing.
 - **Parameters are only as good as the script.** The check proves that a parameter does something at four settings. It does not verify contacts or framing at other values, some ranges are narrow on short clips, and prompt text exists only for the settings the agent wrote it for.
-- **The evidence is qualitative.** One agent run and one seed per result, a small set of short clips, and counts made by eye.
 {: .limits}
 
 ## Conclusion
