@@ -378,6 +378,21 @@ All times are measured on a single B300 GPU. Camera and time edits need no agent
 
 Splitting the work between an agent and a diffusion model gives a video editor with no edit-specific training. The agent supplies what it is good at, an explicit scene in code that can be changed precisely. The diffusion model supplies what it is good at, appearance. Camera, time and visual effects become edits to one scene, they agree with each other because they share it, and an effect, once built, is a program that can be re-run with different numbers. Direct generation is faster and, for familiar events, prettier. The proxy earns its cost when the edit is unusual, when it has to land at a particular moment and place, or when it will need adjusting again.
 
+## Citation
+
+If this note is useful in your work, please cite it as:
+
+```bibtex
+@misc{luo2026proxyscene,
+  title        = {Video Editing through an Agent-Built Proxy Scene},
+  author       = {Luo, Rundong},
+  year         = {2026},
+  month        = nov,
+  howpublished = {\url{https://red-fairy.github.io/blog/2026/video-editing-via-proxy-scene/}},
+  note         = {Blog post}
+}
+```
+
 ## References
 
 1. G. Fang, S. Qian, D. Lu, J. Huang, L. Jiang, X. Wang, Y. Song, L. Jiang, M. Z. Shou. [SolarRenderer: Few-Step Generative Reference Rendering](https://arxiv.org/abs/2610.28630). arXiv:2610.28630, 2026.
