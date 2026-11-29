@@ -14,6 +14,7 @@ thumbnail: /assets/img/blog/proxy-scene.jpg
   .prose h2 { margin-top: 3.2rem; padding: .1rem 0 .1rem .8rem; border-left: .32rem solid var(--c-agent); }
   .prose h3 { color: var(--c-agent); }
   .prose code { background: var(--t-agent); color: #0d3c7a; padding: .08em .35em; border-radius: .25rem; font-size: .9em; }
+  .prose pre code { background: none; padding: 0; color: inherit; font-size: .85rem; }
   .prose .wide { width: auto; }
   .prose .panel { margin: 1.8rem 0; padding: .7rem; background: var(--surface); border: 1px solid var(--rule); border-radius: .7rem; }
   .prose .clips { display: grid; gap: .6rem; margin: 0; }
