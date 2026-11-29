@@ -51,7 +51,7 @@ thumbnail: /assets/img/blog/proxy-scene.jpg
   .prose .clips.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .prose .cells .span3 { grid-row: span 6; align-self: center; }
   .prose .cells .rowcap { grid-column: span 2; margin: 0 0 .35rem; font-size: .875rem; line-height: 1.4; color: var(--body); }
-  .prose .cell .lab.cam { top: 1.95rem; background: rgba(21, 95, 190, .88); }
+  .prose .cell .lab.cam { left: auto; right: .4rem; background: rgba(21, 95, 190, .88); }
   .prose .cell .w-tag { bottom: .4rem; } .prose .cell .w-tag.l { left: .4rem; } .prose .cell .w-tag.r { right: .4rem; }
   .prose .wipe { cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
   .prose .wipe .w-top { position: absolute; inset: 0; height: 100%; clip-path: inset(0 var(--cut) 0 0); }
