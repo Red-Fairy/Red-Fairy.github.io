@@ -378,6 +378,16 @@ All times are measured on a single B300 GPU. Camera and time edits need no agent
 - **Parameters are only as good as the script.** The check proves that a parameter does something at four settings. It does not verify contacts or framing at other values, some ranges are narrow on short clips, and prompt text exists only for the settings the agent wrote it for.
 {: .limits}
 
+## Future work
+
+Most of the limitations above come from the renderer and not from the agent. We use SolarRenderer as it is, and it was not trained on scenes like ours. Three directions follow from that.
+
+**A renderer trained on agent-built proxies.** Our proxies are rougher than the ones the renderer was trained on, and it follows their errors faithfully. Every reconstruction we run gives a training pair for free: the source clip, and the agent's proxy of it from the same camera, with exactly the kind of error the renderer meets at test time. A renderer trained on such pairs could learn to treat the proxy as a guide to layout, motion and timing, and to take fine shape and texture from the first frame. It would still be one model for every kind of edit, so nothing about the framework changes. The open problem is supervision for the edits themselves: a reconstruction pair only covers the clip's own camera and motion, so new views and effects need synthetic scenes or a consistency objective.
+
+**Richer proxy channels.** The grey render discards what the scene already knows. The agent's scene has object identities, depth, and materials that say which surfaces are glass, water or light sources. Rendering these as extra passes costs almost nothing, and it would let a renderer draw the saucer's beam as light and the fish as wet, where today both arrive as plain grey shapes.
+
+**More than one reference frame.** Appearance is fixed only by the first frame, so a region it does not show is imagined again in every render. Conditioning on earlier renders of the same scene, or on a few frames of the source clip, would let a second edit keep what the first one invented, and extend the consistency we have in geometry to appearance.
+
 ## Conclusion
 
 Splitting the work between an agent and a diffusion model gives a video editor with no edit-specific training. The agent supplies what it is good at, an explicit scene in code that can be changed precisely. The diffusion model supplies what it is good at, appearance. Camera, time and visual effects become edits to one scene, they agree with each other because they share it, and an effect, once built, is a program that can be re-run with different numbers. Direct generation is faster and, for familiar events, prettier. The proxy earns its cost when the edit is unusual, when it has to land at a particular moment and place, or when it will need adjusting again.
