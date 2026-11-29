@@ -144,7 +144,7 @@ After that, a new setting needs no agent: the script is re-run with an override 
 
 ## Experiments
 
-Most clips are from [DAVIS](https://davischallenge.org/), between 50 and 104 frames long (2 to 4 seconds); the scenes with people are longer, and two of them (the tango and the stairway dance) are film clips from [ReCamMaster](https://github.com/KlingAIResearch/ReCamMaster)'s example set. Everything is rendered at 1344×768. Each result below comes from one agent run and one diffusion seed. Videos loop. Wherever a video has a white handle, drag it: left of the handle is our render, right of it is the grey proxy it was made from. All handles in a group move together.
+Most clips are from [DAVIS](https://davischallenge.org/), between 50 and 104 frames long (2 to 4 seconds); the scenes with people are longer, and seven of them (the tango, the stairway dance and five camera-control scenes) are film clips from [ReCamMaster](https://github.com/KlingAIResearch/ReCamMaster)'s example set. Everything is rendered at 1344×768. Each result below comes from one agent run and one diffusion seed. Videos loop. Wherever a video has a white handle, drag it: left of the handle is our render, right of it is the grey proxy it was made from. All handles in a group move together.
 
 ### Reconstruction
 
