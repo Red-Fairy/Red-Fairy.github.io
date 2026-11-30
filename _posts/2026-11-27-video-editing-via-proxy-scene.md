@@ -81,7 +81,7 @@ thumbnail: /assets/img/blog/proxy-scene.jpg
 
 <div class="panel teaser">
   <video src="{{ V }}teaser.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
-  <p class="cap">One clip, nine edits, one pipeline. An agent rebuilds the source clip as a 3D scene in code. From that scene come a new camera path, a retime in which the car drives on past the end of the clip, and three visual effects that a second agent writes as scripts: the car bursts apart, a flying saucer carries it away, a giant palm presses it flat. An effect can then be adjusted without an agent by changing a number: the saucer and the palm each arriving 8 frames later, and each at half strength, where the saucer sets the car back down and the palm stops on a half-crushed cabin. The inset is the grey proxy render each video was made from.</p>
+  <p class="cap">One clip, eleven edits, one pipeline. An agent rebuilds the source clip as a 3D scene in code. From that scene come a new camera path, a retime in which the car drives on past the end of the clip, and four visual effects that a second agent writes as scripts: the car bursts apart, a flying saucer carries it away, a giant palm presses it flat, and the car unfolds into a running robot and folds back. An effect can then be adjusted without an agent by changing a number: the saucer and the palm each arriving 8 frames later, and each at half strength, where the saucer sets the car back down and the palm stops on a half-crushed cabin; and the robot at half strength, with its arms and head out and its legs still folded. The inset is the grey proxy render each video was made from.</p>
 </div>
 
 ## Introduction
